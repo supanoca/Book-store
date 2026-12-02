@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/5ea1be782d.js" crossorigin="anonymous"></script>
+  <title>Productos - Book Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-sm navbar-dark custom-navbar">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="img/logotipo-libro-diseno-estilo-colorido-libreria-editorial-compania-libros-enciclopedia-biblioteca_9692-2478.webp" alt="Logo Book Store" class="logo-img">
+          <span class="fw-bold text-white">Book Store</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link active" href="producto.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <div class="text-center mb-5">
+      <h1 class="text-warning fw-bold">Nuestro Catálogo</h1>
+      <p class="text-light opacity-75">Libros, mangas y revistas disponibles en tienda y para envío.</p>
+    </div>
+
+    <section class="row g-4">
+      <article class="col-12 col-sm-6 col-lg-4">
+        <div class="card producto-card h-100">
+          <img src="img/Tomo 1.webp" class="card-img-top producto-img" alt="El Principito">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-warning">El Principito</h5>
+            <p class="card-text flex-grow-1">Edición tapa dura con ilustraciones a color. Clásico de Antoine de Saint-Exupéry.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="precio">S/ 45.00</span>
+              <a href="contacto.html" class="btn btn-acento btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="col-12 col-sm-6 col-lg-4">
+        <div class="card producto-card h-100">
+          <img src="img/Tomo 2.webp" class="card-img-top producto-img" alt="Jujutsu Kaisen Tomo 1">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-warning">Jujutsu Kaisen - Tomo 1</h5>
+            <p class="card-text flex-grow-1">Edición en español con sobrecubierta. Ideal para empezar la colección.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="precio">S/ 38.00</span>
+              <a href="contacto.html" class="btn btn-acento btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="col-12 col-sm-6 col-lg-4">
+        <div class="card producto-card h-100">
+          <img src="img/Tomo 3.webp" class="card-img-top producto-img" alt="Harry Potter y la piedra filosofal">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-warning">Harry Potter y la piedra filosofal</h5>
+            <p class="card-text flex-grow-1">Primer libro de esta emblemática saga de fantasía.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="precio">S/ 65.00</span>
+              <a href="contacto.html" class="btn btn-acento btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="col-12 col-sm-6 col-lg-4">
+        <div class="card producto-card h-100">
+          <img src="img/Tomo 4.webp" class="card-img-top producto-img" alt="One Piece Tomo 1">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-warning">One Piece - Tomo 1</h5>
+            <p class="card-text flex-grow-1">El inicio de la historia de Luffy en edición oficial en español.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="precio">S/ 36.00</span>
+              <a href="contacto.html" class="btn btn-acento btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="col-12 col-sm-6 col-lg-4">
+        <div class="card producto-card h-100">
+          <img src="img/Tomo 5.webp" class="card-img-top producto-img" alt="Revista National Geographic">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-warning">Revista National Geographic</h5>
+            <p class="card-text flex-grow-1">Edición especial sobre ciencia, naturaleza y fotografía de archivo.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="precio">S/ 25.00</span>
+              <a href="contacto.html" class="btn btn-acento btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="col-12 col-sm-6 col-lg-4">
+        <div class="card producto-card h-100">
+          <img src="img/Tomo 6.webp" class="card-img-top producto-img" alt="Dragon Ball Tomo 1">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-warning">Dragon Ball - Tomo 1</h5>
+            <p class="card-text flex-grow-1">Edición en español con el inicio de las aventuras de Goku.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="precio">S/ 42.00</span>
+              <a href="contacto.html" class="btn btn-acento btn-sm">Pedir</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="custom-footer text-white text-center py-4 mt-5">
+    <div class="container">
+      <p class="mb-2">Redes sociales:</p>
+      <div class="social-links d-flex justify-content-center gap-3 mb-3">
+        <a href="https://facebook.com" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://x.com" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://whatsapp.com" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+      <small class="text-secondary">© 2026 Book Store</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
